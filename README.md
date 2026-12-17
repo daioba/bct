@@ -3,10 +3,17 @@
 <p align="center"><a href="https://daioba.github.io/">Daisuke Oba</a>, Hiroki Furuta, Naoaki Okazaki</p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/ICLR-2027-green.svg" alt="ICLR 2027">
   <a href="https://arxiv.org/abs/2610.27641"><img src="https://img.shields.io/badge/arXiv-2610.27641-red.svg" alt="arXiv"></a>
   <a href="https://huggingface.co/daisuk30ba/BCT"><img src="https://img.shields.io/badge/🤗-Huggingface-blue" alt="HuggingFace"></a>
   <a href="https://daioba.github.io/bct/"><img src="https://img.shields.io/badge/Blog%20%20-8A2BE2" alt="Blog"></a>
 </p>
+
+## Updates
+
+- **[2026-12-17]** BCT has been accepted at **ICLR 2027**! 🎉
+
+## Overview
 
 Lowering the sampling temperature of a flow language model by tempering its
 posterior over clean tokens is not consistent with the flow it integrates.
@@ -324,10 +331,10 @@ turn builds on [Duo](https://github.com/s-sahoo/duo),
 ## Citation
 
 ```bibtex
-@article{oba2026bct,
+@inproceedings{oba2026bct,
   title={BCT: Bayes-Consistent Tempering for Flow Language Models},
   author={Oba, Daisuke and Furuta, Hiroki and Okazaki, Naoaki},
-  journal={arXiv preprint arXiv:2610.27641},
-  year={2026}
+  booktitle={The Fifteenth International Conference on Learning Representations},
+  year={2027}
 }
 ```
